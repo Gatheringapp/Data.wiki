@@ -23,7 +23,8 @@
     "soil_condition" : "Acidic, Clay, Loamy, Neutral,Sandy, Slightly Alkaline, Well Drained",
     "form" : "round",
     "landscape_use" : "Border, Hedge, Massing, Screen, Specimen",
-    "special_features" : "Attracts Butterflies,Drought Tolerant, Fragrant Flowers, Good For Hedge, Good For Screen"
+    "special_features" : "Attracts Butterflies,Drought Tolerant, Fragrant Flowers, Good For Hedge, Good For Screen",
+    "plant_uses" : "",
   }
 }
 ```
