@@ -24,7 +24,12 @@
     "form" : "round",
     "landscape_use" : "Border, Hedge, Massing, Screen, Specimen",
     "special_features" : "Attracts Butterflies,Drought Tolerant, Fragrant Flowers, Good For Hedge, Good For Screen",
-    "plant_uses" : "",
+    "medical_uses" : "",
+    "properties" : "Analgesic, Anti-inflammatory, Antibacterial, Antifungal, AntiViral, Cathartic, Depurative, Emollient",
+    "parts_uses" : "Juice of the inner leaf",
+    "constituents" : "amino acids, anthraquinones, enzymes, hormones, lignin, minerals",
+    "preparation_methods" : "The freshest aloe is of course, from your own plant. Apply aloe gel directly to skin for cooling relief to dry, itchy skin, minor burns and rashes. Commercial aloe skin care products (containing stabilized aloe) rarely, if ever, pack the therapeutic punch of fresh aloe because they no longer contain any tannins, and are mostly adulterated with alcohol. You can also incorporate aloe in homemade lotions, and use it as a carrier for essential oils. Add a few drops of Chamomile and/or Lavender oil for burns and scalds.",
+    "tradition_and_folklore" : "Bitter aloes powder is used to stop gossip, slander, and backbiting in African root magick."
   }
 }
 ```
