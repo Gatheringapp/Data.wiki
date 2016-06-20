@@ -1,9 +1,9 @@
 ## Animal Schema
 
-[Data Table](https://docs.google.com/spreadsheets/d/1_1JMdypsdLlUfAuUDCFVYIoWrq79OzZF3_aBfAfIB20/edit#gid=5621368)
-[Data source](http://a-z-animals.com/animals/)
+[Google Spreadsheet](https://docs.google.com/spreadsheets/d/1_1JMdypsdLlUfAuUDCFVYIoWrq79OzZF3_aBfAfIB20/edit#gid=5621368) | [Source](http://a-z-animals.com/animals/)
 
-`{
+```json
+{
   "Animal" : {
     "animal_name" : "Bears",
     "animal_species" : "Asiatic black bear, Brown Bear, Giant Panda, Polar Bear, Spectacled Bear, Sun bear, Big-leaf mahogany",
@@ -34,4 +34,5 @@
     "predators" : "Human, Wolf, Wildcats",
     "distinctive_features" : "Large teeth and paws and strong body"
   }
-}`
+}
+```
