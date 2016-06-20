@@ -4,7 +4,7 @@
 
 ```JSON
 {
-  "How to Sow Large Seeds in Pots or Modules" : {
+  "How_to" : {
     "title" : "How to Sow Large Seeds in Pots or Modules",
     "caption" : "This guide will show how to sow large seeds in pots such as peas, beans, pumpkins, courgettes and sunflowers.",
     "introduction" : "As these seeds are large and easy to handle they will grow into large seedlings, use plastic pots, module seed trays or newspaper pots you have made yourself for this activity.",
